@@ -30,7 +30,18 @@ const TUTORIAIS = [
     duracao: "2 min",
     adicionado: "2026-12-02",
     link: "https://scribehow.com/o/YfTlSYanR7isUinM9C9eQQ/viewer/Laudos_SST__Como_Alimentar_os_Cards_no_Gestao_360__amV7fXTpRBCors1ottNg3A"
+  },
+   {
+    titulo: "Laudos SST - Como salvar os laudos recebidos",
+    descricao: "Neste tutorial, você vai aprender como salvar laudos recebidos por e-mail e o passo certo para salvar no gestão 360.",
+    categoria: "SST",
+    ferramentas: ["Gestão 360"],
+    passos: 18,
+    duracao: "1 min",
+    adicionado: "2026-12-15",
+    link: "https://scribehow.com/o/YfTlSYanR7isUinM9C9eQQ/viewer/Laudos_SST__Como_salvar_os_laudos_recebidos__H1gbJ-OFQ7Goh1AompxPHA"
   }
+   
 
   /* Exemplo de novo tutorial (copie, descomente e preencha):
 
