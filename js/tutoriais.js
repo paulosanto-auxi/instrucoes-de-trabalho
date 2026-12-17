@@ -40,6 +40,16 @@ const TUTORIAIS = [
     duracao: "1 min",
     adicionado: "2026-12-15",
     link: "https://scribehow.com/o/YfTlSYanR7isUinM9C9eQQ/viewer/Laudos_SST__Como_salvar_os_laudos_recebidos__H1gbJ-OFQ7Goh1AompxPHA"
+  },
+   {
+    titulo: "Como alterar o status dos laudos",
+    descricao: "Neste tutorial, você vai aprender como alterar o status dos laudos após a contratação ou agendamento de visita.",
+    categoria: "SST",
+    ferramentas: ["Gestão 360", "Gmail", "Formulário"],
+    passos: 19,
+    duracao: "2 min",
+    adicionado: "2026-12-17",
+    link: "https://scribehow.com/o/YfTlSYanR7isUinM9C9eQQ/viewer/Como_alterar_o_status_dos_laudos__DYj4i7kVRpGJ6WntiMa2VA"
   }
    
 
